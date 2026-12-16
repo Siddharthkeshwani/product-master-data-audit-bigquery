@@ -1,0 +1,3 @@
+project_id,job_id,executed_at_utc,usda_product_rows,gtins_with_leading_zero,consumer,order_lines,before_units,after_units,before_cents,after_cents,failed_lines,retirement_status
+product-master-data-audit,job_Mdw5W-y8qt6senB5SsaPBLv1Ijeh,2026-12-16 16:54:00.549791 UTC,111,86,Inventory export,12,39,39,72150,72150,0,Pending migration
+product-master-data-audit,job_Mdw5W-y8qt6senB5SsaPBLv1Ijeh,2026-12-16 16:54:00.549791 UTC,111,86,Sales extract,12,35,35,25350,25350,0,Ready
