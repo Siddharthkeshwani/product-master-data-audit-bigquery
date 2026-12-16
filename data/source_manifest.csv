@@ -1,3 +1,0 @@
-release_date,source_url,local_container,local_container_sha256,rows_scanned,rows_selected
-2025-12-18,https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_branded_food_csv_2025-12-18.zip,FoodData_Central_branded_food_csv_2025-12-18.scoped.zip,0c6bdd61cece5b03835ad0ffae136280d0b7c7959be7189ef3bd6fc7d5cec72b,1993975,2819
-2026-04-30,https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_branded_food_csv_2026-04-30.zip,FoodData_Central_branded_food_csv_2026-04-30.scoped.zip,d292202c99307696eef65cf038fcb1d9f439ed4b06a5e10b77aef22911380990,1999950,2820
