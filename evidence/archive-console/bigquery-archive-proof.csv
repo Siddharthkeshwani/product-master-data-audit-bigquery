@@ -1,0 +1,3 @@
+project_id,job_id,executed_at_utc,december_release,april_release,december_source_rows,april_source_rows,december_invalid_gtins,april_invalid_gtins,april_only_source_records,april_only_example_fdc_id,april_only_example_gtin,april_only_example_valid_gtin,change_type,product_keys,example_gtin14,example_market,example_december_fdc_id,example_april_fdc_id
+product-master-data-audit,job_r8tACSEo__Hf6BIVQ9hPiC39ldLo,2026-12-16 17:22:12.649428 UTC,2025-12-18,2026-04-30,2819,2820,33,34,1,2757094,34000939343,0,review,154,00016264127339,UNITED STATES,,
+product-master-data-audit,job_r8tACSEo__Hf6BIVQ9hPiC39ldLo,2026-12-16 17:22:12.649428 UTC,2025-12-18,2026-04-30,2819,2820,33,34,1,2757094,34000939343,0,unchanged,495,00000003468708,UNITED STATES,2632472,2632472
