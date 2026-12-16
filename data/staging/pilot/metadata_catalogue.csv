@@ -1,0 +1,10 @@
+asset,classification,confidence,evidence,owner,refresh,approval,downstream_consumers,disposition_recommendation
+products,External provider,High,Official USDA branded food snapshots,USDA FoodData Central,Per USDA archive release,Data steward reviews scoped input,Product master,Automate
+source_manifest,Reference,High,"Version, source URL and SHA-256 for each file",Demo data steward,Every download,Check archive identity,Audit evidence,Retain
+legacy_mapping,Mapping,High,Links retailer SKU to GTIN and market,Demo catalog owner,On SKU change,Consumer owners sign off after reconciliation,Sales extract | Inventory export,Decommission after all sign-offs
+regional_mapping_copy,Mapping,High,Subset of the legacy mapping; compare keys before cutover,Demo regional analyst,Manual copy,Catalog owner reviews missing SKUs,Demo regional analyst,Consolidate after comparing keys
+orders,Transactional,High,One row per simulated retailer order line,Demo retail operations,Per order export,Validate unique line IDs,Migration reconciliation,Retain
+consumer_status,Operational parameter,High,Controls retirement eligibility and records sign-off state,Demo rollout lead,At each migration milestone,Consumer owner approves their own cutover,Retirement gate,Retain
+market_reference,Reference,High,Maps standard market names to country codes,Demo data steward,On market change,Catalog owner approves approved markets,Canonical mapping,Retain
+release_policy,Reference,High,Documents publication and retirement rules implemented in SQL,Demo governance lead,On policy change,Governance lead approves policy updates,Product master | Retirement gate,Retain
+product_master,Master,High,Canonical GTIN–market records built from reviewed provider snapshots,Demo product data steward,Per USDA archive release,Review conflicting candidates,Canonical mapping | Release comparison,Retain
